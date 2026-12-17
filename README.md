@@ -2,144 +2,125 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" alt="Ignatius Karel (@Aitemaa) — Full-stack AI &amp; CRM engineer by day, anti-Electron Rustacian by night" width="100%">
+    <img src="assets/hero-dark.svg" alt="Ignatius Karel (@Aitemaa) — Full-stack Software Engineer at Cekat.AI" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/location-Jakarta%2C%20ID-262626?style=flat-square&labelColor=0a0a0a" alt="Location: Jakarta, Indonesia">
-  <img src="https://img.shields.io/badge/day%20job-Cekat.AI-262626?style=flat-square&labelColor=0a0a0a" alt="Day job: Cekat.AI">
-  <img src="https://img.shields.io/badge/night%20shift-Pure%20Rust-e8262d?style=flat-square&labelColor=0a0a0a" alt="Night shift: Pure Rust">
+  <img src="https://img.shields.io/badge/hub-Jakarta%2C%20ID-262626?style=flat-square&labelColor=0a0a0a" alt="Hub: Jakarta, Indonesia">
+  <img src="https://img.shields.io/badge/crew-Cekat.AI-262626?style=flat-square&labelColor=0a0a0a" alt="Crew: Cekat.AI">
+  <img src="https://img.shields.io/badge/status-shipping-e8262d?style=flat-square&labelColor=0a0a0a" alt="Status: shipping">
   <a href="https://id.linkedin.com/in/ignatius-karel-343940246"><img src="https://img.shields.io/badge/LinkedIn-Ignatius%20Karel-262626?style=flat-square&labelColor=0a0a0a" alt="LinkedIn: Ignatius Karel"></a>
   <a href="mailto:ignatiuskarel@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-262626?style=flat-square&labelColor=0a0a0a" alt="Email Ignatius Karel"></a>
 </p>
 
 <p align="center">
-  <a href="#the-naming-quest">The K·A·R·E·L·I Quest</a> ·
-  <a href="#the-bloat-o-meter">Bloat-O-Meter</a> ·
-  <a href="#career-patch-notes">Patch Notes</a> ·
+  <a href="#flight-manifest">Flight Manifest</a> ·
+  <a href="#what-i-actually-ship">What I Ship</a> ·
   <a href="#inspect-proc">Inspect /proc</a> ·
   <a href="#feeding-the-snake">Commit Snake</a>
 </p>
 
 ---
 
-**Welcome.** I'm **Ignatius Karel** — full-stack software engineer in Jakarta building production AI &amp; CRM systems at **Cekat.AI** by day, and waging a polite, single-binary war against 400 MB Electron apps by night.
+**Welcome aboard.** I'm **Ignatius Karel** — a full-stack software engineer in Jakarta building production AI &amp; CRM systems at **Cekat.AI**.
 
-If a sticky-note app tries to boot a bundled Chromium browser just to hold my grocery list, I take it personally and rewrite it in pure Rust.
+I spent five years in **airline ticketing** before writing production code — which means I learned how to stay calm during 2 AM emergencies, decode cryptic monochrome terminals, and untangle cascading failures long before I met my first broken deploy.
 
 ---
 
-## The Naming Quest
-
-I accidentally started a side quest: replace every bloated everyday desktop utility with a zero-bloat, sub-2 MB native Rust app for **Windows** and **Linux (Wayland / Niri)** — named after a mythological figure so the initials quietly spell out my entire name (**K·A·R·E·L · I·G·N·A·T·I·U·S**).
+## Flight Manifest
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/kareli-quest-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/kareli-quest-light.svg">
-    <img src="assets/kareli-quest-dark.svg" alt="The Naming Quest: Klio, Argus, Rhea, Enki, Lyra, Iris and 7 locked letters of Karel Ignatius" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/boarding-pass-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/boarding-pass-light.svg">
+    <img src="assets/boarding-pass-dark.svg" alt="Career Boarding Pass: Flight IK-2024 from Airline GDS Ticketing to Production Software Engineering" width="100%">
   </picture>
 </p>
-
-| Letter | App | What it replaces | Footprint | The honest reason I built it |
-| :---: | :--- | :--- | :---: | :--- |
-| **K** | [**Klio Pad**](https://github.com/Aitemaa/Klio) (`klio`) | Notepad &amp; sticky notes | `~517 KB` · `21 ms` | A text box has no business eating 200 MB of RAM. |
-| **A** | [**Argus Snap**](https://github.com/Aitemaa/Argus) (`argus`) | Screenshot, annotate &amp; OCR | `~1.2 MB` · instant | Wanted fast snaps, pixelate redaction &amp; offline OCR with zero menus. |
-| **R** | [**Rhea Reel**](https://github.com/Aitemaa/Rhea) (`rhea`) | Game clip &amp; instant replay | `1.29 MiB` · `5.14 ms` | Works on NVIDIA, AMD &amp; Intel Arc — no bloatware account login required. |
-| **E** | **Enki Darkroom** *(in the darkroom)* | Non-destructive photo editor | `cooking...` | Waiting for the safelight to turn off before shipping. |
-| **L** | [**Lyra Audio**](https://github.com/Aitemaa/Lyra) (`lyra`) | Soundboard &amp; voice changer | `free · FOSS` | Paying a subscription just to play a sad trombone on Discord is a crime. |
-| **I** | [**Iris Loupe**](https://github.com/Aitemaa/Iris) (`iris`) | Image viewer &amp; quick editor | `647 KB` · instant | Open an image, flip to the next one — before Windows Photos even wakes up. |
-
-<sub>All K·A·R·E·L·I apps share one warm-neutral design system, auto light/dark OS theming, hairline chrome, a single <code>#E8262D</code> accent, and <strong>0% idle CPU</strong>.</sub>
-
----
-
-## The Bloat-O-Meter
-
-Not vibes — actual measured binary sizes from CI and my **CachyOS + Niri** daily driver:
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bloat-meter-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/bloat-meter-light.svg">
-    <img src="assets/bloat-meter-dark.svg" alt="Bloat-O-Meter comparing Electron apps against K·A·R·E·L·I pure-Rust binaries" width="100%">
-  </picture>
-</p>
-
----
-
-## Career Patch Notes
 
 ```diff
 # CHANGELOG.md — ignatius_karel
 
-+ v3.0 (After Hours)  Started the K·A·R·E·L·I pure-Rust desktop suite.
-                      Removed Chromium from 5 desktop tools. Sleep schedule deprecated.
-
-+ v2.1 (2024 – now)   Joined Cekat.AI as a Full-Stack Engineer.
-                      Building AI conversation pipelines, custom CRMs, Jira-style
-                      ticketing boards, and visual ReactFlow chat-flow builders.
++ v2.1 (2024 – now)   Software Engineer @ Cekat.AI (Jakarta).
+                      Shipping AI conversation pipelines, customizable CRMs,
+                      Jira-style ticketing boards, and visual chat-flow builders.
 
 + v2.0 (2024)         Completed Hacktiv8 Full Stack JavaScript Immersive.
-                      Replaced airline GDS cryptics with TypeScript & PostgreSQL.
+                      Swapped Sabre & Amadeus cryptics for TypeScript & PostgreSQL.
 
 ! v1.0 (2019 – 2024)  Airline Ticketing Team Lead (Traveloka project @ ATI Business Group).
-                      Debugged stranded flights, Sabre/Galileo/Amadeus terminals, and
-                      angry passengers under pressure — honestly great prep for prod incidents.
+                      Rescued stranded itineraries, handled refunds, led the team.
+                      Turbulence tolerance permanently maxed out.
 ```
+
+---
+
+## What I Actually Ship
+
+| Lane | What happens here | Tools of choice |
+| :--- | :--- | :--- |
+| **AI Pipelines** | LLM-powered customer conversations, RAG retrieval, reranking, multi-turn tool calling &amp; observability | `TypeScript` · `Python` · `Go` · `LLMs` |
+| **Real-Time CRM &amp; Ops** | Customizable monday.com-style CRMs, Jira-style drag-and-drop ticketing boards, bulk edits, webhooks &amp; live sync | `Next.js` · `Node.js` · `Socket.io` · `PostgreSQL` · `MongoDB` |
+| **Visual Builders** | Node-based chat-flow canvases so business teams can ship conversation logic without pinging engineering | `React` · `ReactFlow` · `REST APIs` |
+| **Motion Web Craft** | Editorial websites &amp; scroll-choreographed experiences where every transition actually earns its frames | `Next.js` · `Tailwind CSS` · `GSAP` · `Lenis` |
 
 ---
 
 ## Inspect `/proc`
 
-Click any row to poke around:
+Click any command to poke around:
 
 <details>
-<summary><code>$ cat /proc/karel/opinions</code> — <strong>Daily setup &amp; unapologetic hot takes</strong></summary>
+<summary><code>$ diff airline_gds.txt prod_engineering.txt</code> — <strong>Why switching from aviation to engineering felt weirdly familiar</strong></summary>
 <br>
 
-- **Daily Driver:** CachyOS + Niri (Wayland), plus Windows 11 so my Win32/Direct2D code stays honest.
-- **Hot Take #1:** If a utility needs a background updater daemon, an account login, and 350 MB of disk space to take a screenshot, it is malware wearing a nice UI.
-- **Hot Take #2:** `ldd` output on a Linux desktop tool should look lonely (`libc`, `libm`, `libgcc_s` — done).
-- **Hot Take #3:** Good software feels invisible — click, done, `0%` CPU, `0` lingering processes.
-- **Best Engineering Motivation:** Spite (for subscription soundboards) and curiosity (for raw Win32 &amp; Wayland protocols).
-
-</details>
-
-<details>
-<summary><code>$ diff airline_gds.txt linux_terminal.txt</code> — <strong>Why switching from aviation to coding felt weirdly familiar</strong></summary>
-<br>
-
-| Airline Ticketing (Sabre / Amadeus) | Software Engineering (Linux / Rust) |
+| Airline Ticketing (Sabre / Galileo / Amadeus) | Software Engineering (Production) |
 | :--- | :--- |
 | Cryptic 4-letter commands in a dark monochrome terminal | Cryptic 4-letter commands in a dark monochrome terminal |
 | One wrong flag ruins someone's weekend | One wrong flag ruins everyone's weekend |
-| Everything runs on legacy protocols from the 1980s | Everything runs on legacy protocols from the 1980s |
-| People only call you when something is on fire | People only ping you when something is on fire |
+| Half the industry runs on legacy protocols from the 1980s | Half the industry runs on legacy protocols from the 1980s |
+| Nobody calls to say everything arrived on time | Nobody pings to say the deploy worked |
 
-*Honestly, the transition was seamless.*
+*Honestly, the transfer was seamless.*
 
 </details>
 
 <details>
-<summary><code>$ cat /etc/stack.toml</code> — <strong>Day job vs. night shift toolbox</strong></summary>
+<summary><code>$ cat /etc/stack.toml</code> — <strong>The toolbox</strong></summary>
 <br>
 
 ```toml
-[day_job]
-role      = "Full-Stack Engineer @ Cekat.AI"
-languages = ["TypeScript", "JavaScript", "Go", "Python"]
-frontend  = ["Next.js", "React", "Tailwind CSS", "ReactFlow", "GSAP", "Lenis"]
-backend   = ["Node.js", "Express", "Socket.io", "PostgreSQL", "MongoDB"]
-ai        = ["RAG pipelines", "Tool calling", "Reranking", "LLM workflows"]
+[languages]
+primary   = ["TypeScript", "JavaScript"]
+also      = ["Go", "Python", "SQL"]
 
-[night_shift]
-role      = "Maintainer of the K·A·R·E·L·I Suite"
-languages = ["Rust (Edition 2024)"]
-linux     = ["wayrs-client", "Wayland", "PipeWire", "CachyOS", "Niri"]
-windows   = ["Raw Win32", "Direct2D", "DXGI", "WASAPI", "Media Foundation"]
-forbidden = ["Electron", "WebView2", "telemetry", "subscription paywalls"]
+[frontend]
+framework = ["Next.js", "React", "React Native"]
+styling   = ["Tailwind CSS", "HTML5", "CSS3"]
+motion    = ["GSAP", "ScrollTrigger", "Lenis", "ReactFlow"]
+
+[backend]
+runtime   = ["Node.js", "Express", "Apollo GraphQL"]
+realtime  = ["Socket.io", "Webhooks", "REST APIs"]
+databases = ["PostgreSQL", "MongoDB", "Sequelize"]
+infra     = ["AWS", "Vercel"]
+
+[ai]
+systems   = ["RAG pipelines", "Query rephrasing", "Reranking", "Tool calling"]
+```
+
+</details>
+
+<details>
+<summary><code>$ tail -n 4 /var/log/karel.log</code> — <strong>Unfiltered notes from the flight deck</strong></summary>
+<br>
+
+```log
+[INFO]  Nothing in a prod incident is scarier than a missed connecting flight.
+[INFO]  Yes, I still remember GDS cryptics. No, I will not demonstrate.
+[WARN]  Will spend 40 extra minutes tuning a 300ms easing curve until it feels right.
+[OK]    Coffee level nominal. Cleared for takeoff.
 ```
 
 </details>
@@ -148,18 +129,18 @@ forbidden = ["Electron", "WebView2", "telemetry", "subscription paywalls"]
 
 ## Feeding the Snake
 
-A tiny `#E8262D` snake automatically eats my GitHub contribution graph every night — zero idle CPU on my machine, all on GitHub's servers:
+A tiny `#E8262D` snake automatically eats my GitHub contribution graph every night:
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aitemaa/Aitemaa/output/snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aitemaa/Aitemaa/output/snake-light.svg">
-    <img src="https://raw.githubusercontent.com/Aitemaa/Aitemaa/output/snake-dark.svg" alt="K·A·R·E·L·I themed contribution snake eating Aitemaa's GitHub commits" width="100%">
+    <img src="https://raw.githubusercontent.com/Aitemaa/Aitemaa/output/snake-dark.svg" alt="Contribution snake eating Aitemaa's GitHub commits" width="100%">
   </picture>
 </p>
 
 ---
 
 <p align="center">
-  <sub>If you like tiny, instant native tools — or just want to watch me try to find mythical names for <code>G · N · A · T · I · U · S</code> — drop a star or <a href="mailto:ignatiuskarel@gmail.com">say hi</a>.</sub>
+  <sub>Always down to talk AI systems, full-stack architecture, or questionable flight layovers — <a href="mailto:ignatiuskarel@gmail.com">say hi</a> or find me on <a href="https://id.linkedin.com/in/ignatius-karel-343940246">LinkedIn</a>.</sub>
 </p>

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 264" width="1280" height="264" role="img" aria-label="Career Boarding Pass: Flight IK-2024 from Airline GDS Ticketing to Production Software Engineering">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    @keyframes flyAcross {
+      0% { transform: translateX(0px); opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { transform: translateX(300px); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes scanBar {
+      0%, 100% { transform: translateX(0px); opacity: 0.25; }
+      50% { transform: translateX(304px); opacity: 0.95; }
+    }
+    .plane { animation: flyAcross 3.6s ease-in-out infinite; }
+    .live { animation: pulseDot 1.9s ease-in-out infinite; }
+    .scanner { animation: scanBar 3.2s ease-in-out infinite; }
+  </style>
+
+  <!-- Main Boarding Pass Body (with subtle perforation cutout illusion at x=896) -->
+  <rect x="1" y="1" width="1278" height="262" rx="22" fill="#EFEEE9" stroke="#D8D6CF" stroke-width="1.5"/>
+
+  <!-- Subtle tinted stub background -->
+  <path d="M896 2 H1257 A21 21 0 0 1 1278 23 V241 A21 21 0 0 1 1257 262 H896 Z" fill="#F8F7F4"/>
+
+  <!-- Top accent header bar (left ticket) -->
+  <line x1="1" y1="52" x2="896" y2="52" stroke="#D8D6CF" stroke-width="1"/>
+  <rect x="34" y="15" width="124" height="22" rx="6" fill="#E8262D"/>
+  <text x="96" y="30" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#FFFFFF">BOARDING PASS</text>
+  <text x="174" y="30" class="mono" font-size="12" font-weight="600" letter-spacing="1.2" fill="#696863">FLIGHT IK-2024 · CAREER TRANSFER</text>
+
+  <circle cx="776" cy="26" r="4" fill="#E8262D" class="live"/>
+  <text x="788" y="30" class="mono" font-size="11.5" font-weight="600" fill="#191919">BOARDED</text>
+
+  <!-- Perforation line + ticket notches -->
+  <line x1="896" y1="16" x2="896" y2="248" stroke="#BDBBB4" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="896" cy="1" r="11" fill="#EFEEE9" stroke="#D8D6CF" stroke-width="1.5"/>
+  <circle cx="896" cy="263" r="11" fill="#EFEEE9" stroke="#D8D6CF" stroke-width="1.5"/>
+  <!-- Mask notch outer strokes cleanly -->
+  <rect x="880" y="-12" width="32" height="13" fill="#EFEEE9"/>
+  <rect x="880" y="263" width="32" height="13" fill="#EFEEE9"/>
+
+  <!-- Center Route: GDS to DEV -->
+  <!-- Origin: GDS -->
+  <text x="48" y="120" class="sans" font-size="52" font-weight="800" letter-spacing="3" fill="#191919">GDS</text>
+  <text x="48" y="144" class="mono" font-size="12" fill="#696863">Sabre · Galileo · Amadeus</text>
+  <text x="48" y="162" class="mono" font-size="11" fill="#94928B">AIRLINE TICKETING · 2019–2024</text>
+
+  <!-- Animated Flight Path -->
+  <g transform="translate(278 104)">
+    <circle cx="0" cy="0" r="5" fill="#BDBBB4"/>
+    <circle cx="316" cy="0" r="5" fill="#E8262D"/>
+    <line x1="12" y1="0" x2="304" y2="0" stroke="#BDBBB4" stroke-width="2" stroke-dasharray="6 6"/>
+    <!-- Animated plane icon gliding along the route -->
+    <g class="plane">
+      <path d="M 6 0 L -8 -7 L -5 -1 L -12 -1 L -12 1 L -5 1 L -8 7 Z" fill="#E8262D" transform="translate(12 0) scale(1.35)"/>
+    </g>
+    <!-- Layover pill -->
+    <rect x="92" y="16" width="132" height="22" rx="11" fill="#F8F7F4" stroke="#D8D6CF" stroke-width="1"/>
+    <text x="158" y="30.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#696863">VIA HACKTIV8 '24</text>
+  </g>
+
+  <!-- Destination: DEV -->
+  <text x="646" y="120" class="sans" font-size="52" font-weight="800" letter-spacing="3" fill="#191919">DEV</text>
+  <text x="646" y="144" class="mono" font-size="12" fill="#696863">TypeScript · AI · CRM</text>
+  <text x="646" y="162" class="mono" font-size="11" fill="#C2161C" font-weight="600">PRODUCTION ENG · 2024–NOW</text>
+
+  <!-- Bottom Passenger Metadata Strip -->
+  <line x1="34" y1="186" x2="862" y2="186" stroke="#D8D6CF" stroke-width="1"/>
+
+  <g transform="translate(48 206)">
+    <text x="0" y="0" class="mono" font-size="10" letter-spacing="1" fill="#94928B">PASSENGER</text>
+    <text x="0" y="21" class="sans" font-size="14" font-weight="700" fill="#191919">IGNATIUS KAREL</text>
+
+    <text x="220" y="0" class="mono" font-size="10" letter-spacing="1" fill="#94928B">HUB</text>
+    <text x="220" y="21" class="sans" font-size="14" font-weight="700" fill="#191919">JAKARTA (CGK)</text>
+
+    <text x="430" y="0" class="mono" font-size="10" letter-spacing="1" fill="#94928B">CREW</text>
+    <text x="430" y="21" class="sans" font-size="14" font-weight="700" fill="#191919">CEKAT.AI</text>
+
+    <text x="620" y="0" class="mono" font-size="10" letter-spacing="1" fill="#94928B">SEAT</text>
+    <text x="620" y="21" class="mono" font-size="14" font-weight="700" fill="#C2161C">FULL-STACK</text>
+  </g>
+
+  <!-- Right Tear-off Stub -->
+  <line x1="896" y1="52" x2="1278" y2="52" stroke="#D8D6CF" stroke-width="1"/>
+  <text x="932" y="30" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#191919">IK-2024 · STUB</text>
+  <text x="1240" y="30" text-anchor="end" class="mono" font-size="11" fill="#696863">@AITEMAA</text>
+
+  <g class="mono" font-size="11.5">
+    <text x="932" y="84" fill="#94928B">CLASS</text>
+    <text x="1240" y="84" text-anchor="end" fill="#191919" font-weight="700">PRODUCTION</text>
+
+    <text x="932" y="114" fill="#94928B">TURBULENCE</text>
+    <text x="1240" y="114" text-anchor="end" fill="#191919" font-weight="600">DEBUGGED</text>
+
+    <text x="932" y="144" fill="#94928B">BAGGAGE</text>
+    <text x="1240" y="144" text-anchor="end" fill="#696863">0% EGO · 100% SHIP</text>
+  </g>
+
+  <line x1="932" y1="164" x2="1240" y2="164" stroke="#D8D6CF" stroke-width="1"/>
+
+  <!-- Barcode + animated red laser scanner -->
+  <g>
+    <rect x="932" y="184" width="3" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="942.0" y="184" width="6" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="955.0" y="184" width="4" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="966.0" y="184" width="7" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="981.0" y="184" width="2" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="993.0" y="184" width="2" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1003.0" y="184" width="6" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1016.0" y="184" width="4" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1027.0" y="184" width="5" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1040.0" y="184" width="2" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1053.0" y="184" width="2" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1063.0" y="184" width="5" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1075.0" y="184" width="4" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1086.0" y="184" width="7" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1100.0" y="184" width="3" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1113.0" y="184" width="2" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1124.0" y="184" width="3" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1134.0" y="184" width="6" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1147.0" y="184" width="3" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1160.0" y="184" width="2" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1171.0" y="184" width="2" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1184.0" y="184" width="3" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1194.0" y="184" width="5" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1206.0" y="184" width="3" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1220.0" y="184" width="2" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="1231.0" y="184" width="2" height="40" rx="1" fill="#191919" opacity="0.88"/>
+    <rect x="932" y="180" width="3" height="48" rx="1.5" fill="#E8262D" class="scanner"/>
+  </g>
+  <text x="1086" y="242" text-anchor="middle" class="mono" font-size="10" letter-spacing="2.4" fill="#94928B">AITEMAA-CGK-PROD-2026</text>
+</svg>

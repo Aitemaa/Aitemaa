@@ -1,4 +1,4 @@
-name: Generate K·A·R·E·L·I Contribution Snake
+name: Generate Contribution Snake
 
 on:
   schedule:
@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate K·A·R·E·L·I themed contribution snake SVGs
+      - name: Generate dark and light contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
